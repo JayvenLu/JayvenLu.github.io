@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Xiaofan Lu works on vision-based tactile sensing, visuotactile robot learning, and dexterous manipulation.">
+  <meta name="description" content="Xiaofan Lu works on vision-based tactile sensing, tactile data generation, and fine robotic manipulation.">
   <meta name="theme-color" content="#f3f5f7">
   <link rel="canonical" href="https://jayvenlu.github.io/">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/style.css">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xiaofan Lu | Robotics Researcher">
-  <meta property="og:description" content="Vision-based tactile sensing, visuotactile robot learning, and dexterous manipulation.">
+  <meta property="og:description" content="Vision-based tactile sensing, tactile data generation, and fine robotic manipulation.">
   <meta property="og:url" content="https://jayvenlu.github.io/">
   <meta property="og:image" content="https://jayvenlu.github.io/assets/images/og-cover.webp">
   <meta name="twitter:card" content="summary_large_image">
@@ -30,7 +30,7 @@
           <p class="profile-affiliation">Huazhong University of Science and Technology</p>
         </div>
 
-        <p class="profile-focus">Vision-based tactile sensing<br>Visuotactile robot learning<br>Dexterous manipulation</p>
+        <p class="profile-focus">Vision-based tactile sensing<br>Tactile data generation<br>Fine robotic manipulation</p>
 
         <div class="profile-links">
           <div class="email-control">
@@ -62,15 +62,17 @@
             <h2>Hi there!</h2>
             <div class="prose">
               <p>
-                I am an M.Eng. student in Mechanical Engineering at Huazhong University of Science and Technology,
-                advised by Prof. Hua Yang, with expected graduation in June 2027. My research focuses on
-                vision-based tactile sensing and visuotactile learning for dexterous, contact-rich robotic manipulation.
+                I am an M.Eng. student in Mechanical Engineering at <a href="https://english.hust.edu.cn/" target="_blank" rel="noreferrer">Huazhong University of Science and Technology</a>,
+                where I work with <a href="https://en-mse.hust.edu.cn/info/1101/2371.htm" target="_blank" rel="noreferrer">Prof. Hua Yang</a>.
+                I expect to graduate in June 2027. My research focuses on vision-based tactile sensing,
+                tactile data generation, and fine robotic manipulation.
               </p>
               <p>
-                My work spans tactile sensor design, 3D geometry reconstruction, three-axis force estimation,
-                and real-time FPGA deployment. I also work on visuotactile fusion, imitation learning, and
-                simulation-to-real transfer for multi-scale fine manipulation, connecting contact perception
-                with robot action learning.
+                I design curved tactile fingertips and use multispectral images to reconstruct 3D contact geometry
+                and estimate three-axis forces. I have also deployed depth and normal-force estimation on an FPGA.
+                To generate labeled tactile images from a few real samples, I use a calibrated imaging model
+                to render contacts at different positions and in-plane orientations. For fine manipulation,
+                I combine vision and touch to train imitation learning policies for tasks such as simulated embroidery.
               </p>
             </div>
           </section>
@@ -98,30 +100,15 @@
           </section>
 
           <section class="content-section">
-            <h2>Research Interests</h2>
-            <ul class="interest-list">
-              <li>Tactile geometry and force perception</li>
-              <li>Visuotactile multimodal fusion</li>
-              <li>Imitation learning for fine manipulation</li>
-              <li>Simulation-to-real transfer</li>
-              <li>Real-time edge perception</li>
-            </ul>
-          </section>
-
-          <section class="content-section">
             <h2>Technical Practice</h2>
             <dl class="skills-list">
               <div>
-                <dt>Sensing</dt>
-                <dd>Optical and mechanical sensor design, elastomer fabrication, multispectral imaging, geometric and force calibration</dd>
+                <dt>Vision-based tactile sensing</dt>
+                <dd>Optical and mechanical sensor design, elastomer fabrication, multispectral imaging, geometric and force calibration, photometric stereo, surface reconstruction, force estimation, inverse rendering, and synthetic tactile data generation</dd>
               </div>
               <div>
                 <dt>Robot Learning</dt>
                 <dd>Visuotactile fusion, imitation learning, simulation-to-real transfer, long-horizon fine manipulation</dd>
-              </div>
-              <div>
-                <dt>Perception</dt>
-                <dd>Photometric stereo, surface reconstruction, force estimation, inverse rendering, synthetic data</dd>
               </div>
               <div>
                 <dt>Hardware</dt>
@@ -142,6 +129,18 @@
               <li><time datetime="2025">2025</time><span>Published the SMF-PSNN project page and paper in IEEE/ASME Transactions on Mechatronics.</span></li>
               <li><time datetime="2025">2025</time><span>Published the GelSplitter3D project page and paper at IEEE/RSJ IROS.</span></li>
             </ul>
+          </section>
+
+          <section class="content-section">
+            <h2>Beyond Research</h2>
+            <div class="prose">
+              <p>
+                I love playing basketball and used to captain the men's team at HUST's School of Mechanical Science and Engineering.
+                I also love to sing, and I'm a die-hard Jay Chou fan. When I watch movies, I usually go for
+                sci-fi, mysteries, or comedies.
+              </p>
+              <p><a href="https://v.douyin.com/IhqhkTM8v3o/" target="_blank" rel="noreferrer">My Douyin profile</a></p>
+            </div>
           </section>
         </section>
 
@@ -208,7 +207,7 @@
         <section id="projects" class="tab-panel" role="tabpanel" aria-labelledby="tab-projects" hidden>
           <header class="panel-header">
             <h2>Projects</h2>
-            <p>Selected research and engineering work across tactile sensing, robot learning, and deployment.</p>
+            <p>Selected research and engineering work.</p>
           </header>
 
           <div class="project-list">
@@ -228,11 +227,6 @@
                   Implemented hardware-oriented pipelines for surface-normal inference, boundary-prior depth
                   reconstruction, and normal-force estimation on Xilinx Zynq UltraScale+ platforms.
                 </p>
-                <p class="project-result">
-                  Depth mean absolute error is 0.0415 mm. The FPGA image-to-normal-force pipeline achieves
-                  1.09 ms/frame latency and 8.41 mJ/frame energy consumption. Computation rates reach
-                  1022 Hz for image-to-depth and 918 Hz for image-to-normal-force.
-                </p>
                 <div class="item-links">
                   <a href="https://jayvenlu.github.io/fastac-website/" target="_blank" rel="noreferrer">Project page</a>
                   <a href="https://arxiv.org/abs/2607.28416" target="_blank" rel="noreferrer">arXiv</a>
@@ -250,10 +244,6 @@
                 <p>
                   Worked on visuotactile imitation learning for multi-scale, contact-rich bimanual manipulation. The project combines tactile-informed simulation data generation, memory-efficient multimodal sparse attention, and multi-expert action learning to address limited demonstrations, small-target perception, and coarse-to-fine action coordination.
                 </p>
-                <p class="project-result">
-                  Reduces memory usage for multi-scale fusion from 24 GB to 7.4 GB. The complete method achieves
-                  a 100% success rate in the evaluated 800-step simulated long-horizon embroidery task.
-                </p>
               </div>
             </article>
 
@@ -269,26 +259,13 @@
                   dexterous hands. Responsible for end-effector vision-based tactile sensor design, 3D reconstruction
                   and force estimation algorithms, calibration, testing, and system integration.
                 </p>
-                <p class="project-result">
-                  Delivered vision-based tactile sensor prototypes and accompanying technical documentation for
-                  two-finger, three-finger, and five-finger platforms.
-                </p>
                 <div class="item-links">
                   <a href="https://jayvenlu.github.io/two-finger-gripper/" target="_blank" rel="noreferrer">Two-finger gripper</a>
                   <a href="https://jayvenlu.github.io/three-finger-gripper/" target="_blank" rel="noreferrer">Three-finger gripper</a>
                   <a href="https://jayvenlu.github.io/five-finger-hand/" target="_blank" rel="noreferrer">Five-finger hand</a>
-                </div>
-                <div class="project-impact">
-                  <p>
-                    <strong>Industry Impact.</strong> My work on vision-based tactile sensor adaptation, calibration, and
-                    perception algorithms supported Zhejiang Shiyue Technology (LumiBot) in developing the Lumi-Tac
-                    vision-based tactile sensor and Lumi-Dex dexterous-hand product line.
-                  </p>
-                  <div class="item-links">
-                    <a href="http://lumirobot.net/" target="_blank" rel="noreferrer">Company website</a>
-                    <a href="https://mp.weixin.qq.com/s/aN7jpB5ka_K8SEgIMlM8Rg" target="_blank" rel="noreferrer">Lumi-Tac</a>
-                    <a href="https://mp.weixin.qq.com/s/rqfRgZj3CRCiauIa1_Gb-Q" target="_blank" rel="noreferrer">Lumi-Dex</a>
-                  </div>
+                  <a href="http://lumirobot.net/" target="_blank" rel="noreferrer">Company website</a>
+                  <a href="https://mp.weixin.qq.com/s/aN7jpB5ka_K8SEgIMlM8Rg" target="_blank" rel="noreferrer">Lumi-Tac</a>
+                  <a href="https://mp.weixin.qq.com/s/rqfRgZj3CRCiauIa1_Gb-Q" target="_blank" rel="noreferrer">Lumi-Dex</a>
                 </div>
               </div>
             </article>
@@ -302,11 +279,9 @@
                 <h3>Neural Inverse Rendering and Synthetic Tactile Data</h3>
                 <p>
                   Developed SMF-PSNN for near-field multi-source illumination self-calibration, surface-normal
-                  and depth reconstruction, and RGB-NIR tactile image synthesis. The calibrated rendering model
-                  generates transferable tactile observations for pose estimation, fingerprint recognition,
-                  and slip detection.
+                  and depth reconstruction, and RGB-NIR tactile image synthesis for pose estimation, fingerprint
+                  recognition, and slip detection.
                 </p>
-                <p class="project-result">Neural inverse rendering reaches 30.22 dB PSNR, improving by 6.33 dB over the single-light-source baseline.</p>
                 <div class="item-links">
                   <a href="https://jayvenlu.github.io/smf-psnn-website/" target="_blank" rel="noreferrer">Project page</a>
                   <a href="https://doi.org/10.1109/TMECH.2025.3640680" target="_blank" rel="noreferrer">IEEE paper</a>
@@ -319,7 +294,7 @@
         <section id="panel-build" class="tab-panel" role="tabpanel" aria-labelledby="tab-build" data-panel="build" hidden>
           <header class="panel-header">
             <h2>Build</h2>
-            <p>Hardware systems I helped build for vision-based tactile manipulation.</p>
+            <p>Hardware systems I helped build.</p>
           </header>
 
           <div class="build-hub" aria-label="Hardware system overview">
