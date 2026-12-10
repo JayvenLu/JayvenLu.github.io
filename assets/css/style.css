@@ -167,14 +167,21 @@ h3 {
   font-weight: 400;
 }
 
+.profile-title,
+.profile-affiliation {
+  white-space: nowrap;
+}
+
 .profile-title {
   margin-bottom: 0.3rem;
   color: var(--ink);
+  font-size: 0.9rem;
   font-size: min(1rem, 5.2cqi);
 }
 
 .profile-affiliation {
   margin-bottom: 0;
+  font-size: 0.8rem;
   font-size: min(0.9rem, 4.65cqi);
 }
 
