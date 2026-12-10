@@ -155,7 +155,9 @@ h3 {
 }
 
 .profile-heading {
+  container-type: inline-size;
   min-width: 0;
+  margin-inline: -1.5rem;
   text-align: center;
 }
 
@@ -168,13 +170,12 @@ h3 {
 .profile-title {
   margin-bottom: 0.3rem;
   color: var(--ink);
-  font-size: 1rem;
+  font-size: min(1rem, 5.2cqi);
 }
 
 .profile-affiliation {
   margin-bottom: 0;
-  color: var(--muted);
-  font-size: 0.9rem;
+  font-size: min(0.9rem, 4.65cqi);
 }
 
 .profile-focus {
@@ -258,6 +259,8 @@ h3 {
 .tab-nav {
   display: inline-flex;
   width: auto;
+  max-width: 100%;
+  overflow-x: auto;
   margin-bottom: 2.75rem;
   padding: 0.3rem;
   background: var(--page);
@@ -343,18 +346,6 @@ h3 {
   margin-bottom: 0;
   color: var(--muted);
   font-size: 0.96rem;
-}
-
-.interest-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.45rem 2rem;
-  margin: 0;
-  padding-left: 1.25rem;
-}
-
-.interest-list li::marker {
-  color: var(--link);
 }
 
 .skills-list {
@@ -520,32 +511,8 @@ h3 {
   margin-bottom: 0.65rem;
 }
 
-.project-body .project-result {
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
 .project-body .item-links {
   margin-top: 0.65rem;
-}
-
-.project-impact {
-  margin-top: 1rem;
-  padding: 0.9rem 1rem;
-  background: var(--page);
-  border-left: 3px solid var(--link);
-  border-radius: 0 0.35rem 0.35rem 0;
-}
-
-.project-impact p {
-  margin-bottom: 0;
-  font-size: 0.95rem;
-}
-
-.project-impact strong {
-  color: var(--ink);
-  font-weight: 500;
 }
 
 .build-hub {
@@ -683,6 +650,7 @@ h3 {
   }
 
   .profile-heading {
+    margin-inline: 0;
     text-align: left;
   }
 
@@ -773,12 +741,11 @@ h3 {
   }
 
   .profile-title {
-    font-size: 0.86rem;
+    font-size: min(0.95rem, 5.2cqi);
   }
 
   .profile-affiliation {
-    font-size: 0.8rem;
-    overflow-wrap: anywhere;
+    font-size: min(0.88rem, 4.65cqi);
   }
 
   .profile-heading,
@@ -790,7 +757,6 @@ h3 {
   .project-list,
   .project-item,
   .project-body,
-  .project-impact,
   .build-hub,
   .build-card,
   .build-card-body {
@@ -852,10 +818,6 @@ h3 {
     gap: 0.35rem;
   }
 
-  .interest-list {
-    grid-template-columns: 1fr;
-  }
-
   .publication-item {
     grid-template-columns: 1fr;
     gap: 1.25rem;
@@ -881,6 +843,21 @@ h3 {
   .site-footer {
     display: grid;
     gap: 0.25rem;
+  }
+}
+
+@media (max-width: 440px) {
+  .profile-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-photo {
+    grid-row: auto;
+    justify-self: center;
+  }
+
+  .profile-heading {
+    text-align: center;
   }
 }
 
