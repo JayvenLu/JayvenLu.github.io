@@ -194,48 +194,16 @@ h3 {
 }
 
 .profile-links {
-  display: grid;
-  min-width: 0;
-  gap: 0.65rem;
-}
-
-.profile-links > a,
-.email-control {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  min-height: 2.85rem;
-  padding: 0 0.9rem;
-  color: var(--ink);
-  background: rgba(255, 255, 255, 0.68);
-  border: 1px solid var(--line);
-  border-radius: 0.35rem;
-  font-size: 0.88rem;
+  justify-content: center;
+  gap: 0.55rem;
+  color: var(--muted);
+  font-size: 1rem;
 }
 
-.profile-links > a:hover {
-  color: var(--link);
-  background: #ffffff;
-  text-decoration: none;
-}
-
-.email-control {
-  min-width: 0;
-  gap: 0.5rem;
-}
-
-.email-control span:first-child {
-  overflow-wrap: anywhere;
-}
-
-.email-control button {
-  flex: 0 0 auto;
-  padding: 0;
-  color: var(--link);
-  background: transparent;
-  border: 0;
-  cursor: pointer;
-  font-size: 0.8rem;
+.profile-links a {
+  padding: 0.45rem 0.15rem;
 }
 
 .profile-location {
@@ -564,17 +532,6 @@ h3 {
   font-size: 0.82rem;
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 [hidden] {
   display: none !important;
 }
@@ -649,15 +606,7 @@ h3 {
   }
 
   .profile-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-  }
-
-  .profile-links > a,
-  .email-control {
-    min-height: 2.35rem;
-    padding-inline: 0.75rem;
+    justify-content: flex-start;
   }
 
   .profile-location {
@@ -752,15 +701,7 @@ h3 {
 
   .profile-links {
     grid-column: 1 / -1;
-    width: 100%;
-  }
-
-  .email-control {
-    flex: 1 1 13rem;
-  }
-
-  .profile-links > a {
-    flex: 1 1 6rem;
+    justify-content: center;
   }
 
   .tab-nav {
