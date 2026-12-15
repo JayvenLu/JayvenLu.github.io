@@ -90,35 +90,6 @@ window.addEventListener("hashchange", () => {
   activateTab(tabFromHash());
 });
 
-const copyButton = document.querySelector("#copy-email");
-const emailAddress = document.querySelector("#email-address");
-const copyStatus = document.querySelector("#copy-status");
-
-if (copyButton && emailAddress && copyStatus) {
-  copyButton.addEventListener("click", async () => {
-    const email = emailAddress.textContent.trim();
-
-    try {
-      await navigator.clipboard.writeText(email);
-      copyButton.textContent = "Copied";
-      copyStatus.textContent = "Email address copied to clipboard.";
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(emailAddress);
-      const selection = window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      copyButton.textContent = "Selected";
-      copyStatus.textContent = "Email address selected. Use your system copy command.";
-    }
-
-    window.setTimeout(() => {
-      copyButton.textContent = "Copy";
-      copyStatus.textContent = "";
-    }, 2000);
-  });
-}
-
 const year = document.querySelector("#current-year");
 if (year) {
   year.textContent = String(new Date().getFullYear());
